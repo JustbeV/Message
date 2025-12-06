@@ -85,14 +85,14 @@
       text-align:left;
       line-height:1.55;
       font-size:16px;
-      white-space:pre-wrap; /* preserve newlines */
+      white-space:pre-wrap; 
       word-wrap:break-word;
       color:#5b3947;
       font-weight:500;
       letter-spacing:0.1px;
     }
 
-    /* typewriter caret (visible while typing) */
+    
     #text.typing::after{
       content: "";
       display: inline-block;
@@ -176,14 +176,12 @@
     </div>
   </div>
 
-  <!-- optional short chime (user must click to play) -->
+  
   <audio id="chime" preload="auto" src="Fallin.mp3">
-    <!-- small generated tone via base64 silent fallback (browsers may ignore) -->
-    <!-- I won't include an external file. If you want audio, replace src with your mp3. -->
   </audio>
 
   <script>
-    // The exact message you provided:
+   
     const message = `Hi, sorry… but I don’t like you as a friend anymore.
 I think I’m in love na. I know this happened too fast, but I also know what love truly is.
 Don’t worry, I don’t mean the kind of “love” this world talks about. I mean the love God teaches us:
@@ -207,11 +205,10 @@ Will you give me the chance to date you?`;
     const chime = document.getElementById('chime');
 
     // helper: create a floating heart at random position and animate it
-    // helper: create a floating heart at random position and animate it
 function spawnHeart() {
   const heart = document.createElement('div');
   heart.className = 'heart';
-  heart.textContent = '❤️'; // actual heart
+  heart.textContent = '❤️'; 
 
   // random starting x near center
   const startX = window.innerWidth/2 + (Math.random()-0.5)*160;
